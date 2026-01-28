@@ -1,7 +1,9 @@
 target/
+logs/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+dependency-reduced-pom.xml
 
 ### IntelliJ IDEA ###
 .idea/modules.xml
@@ -36,3 +38,5 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+truststore*
